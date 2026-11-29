@@ -56,6 +56,7 @@ Each resource may be tagged with a LinkedIn link in addition to the original lin
 - [Database Types](https://github.com/amartinson193/The_Ultimate_List_of_Free_SQL_Resources/blob/main/CheatSheets/Types%20of%20Databases.jpeg)
 - [SQL Queries Cheat Sheet](https://helpercodes.com/sql-query-cheatsheet-tutorial/)
 - [SQL tips and tricks](https://github.com/ben-nour/SQL-tips-and-tricks)
+- [SQL Cheat Sheet, PostgreSQL & SQLite side by side - sqlstreak](https://sqlstreak.com/sql-cheat-sheet)
 
 ## Cheatsheets (Multi-Page Booklets)
 
@@ -94,6 +95,7 @@ Each resource may be tagged with a LinkedIn link in addition to the original lin
 
 **Open-Source Databases for Practice**
 - [Chinook Database](https://github.com/lerocha/chinook-database) [[LinkedIn]](https://www.linkedin.com/feed/update/urn:li:activity:7024033934464192512)
+- [Rocket Pizza, animal shelter and music-streaming sample databases (CC BY 4.0) - sqlstreak](https://sqlstreak.com/datasets)
 
 **Interactive**
 - [SQLBattle](https://sqlbattle.dev/)
@@ -105,6 +107,7 @@ Each resource may be tagged with a LinkedIn link in addition to the original lin
 - [Ace The SQL Interview - DataLemur](https://datalemur.com/) [[LinkedIn]](https://www.linkedin.com/feed/update/urn:li:activity:6968283612706177026)
 - [SQL Interview Questions - BoldCoder](https://boldcoder.blogspot.com/2024/08/fresher-sql-interview-questions.html)
 - [SQL Concepts - Data.World](https://docs.data.world/documentation/sql/concepts/basic/SELECT_and_FROM.html)
+- [SQL Practice Sets (88 exercises with answers, PostgreSQL or SQLite in the browser) - sqlstreak](https://sqlstreak.com/sql-practice)
 
 ## SQL Tools
 
