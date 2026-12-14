@@ -98,6 +98,7 @@ Each resource may be tagged with a LinkedIn link in addition to the original lin
 - [Rocket Pizza, animal shelter and music-streaming sample databases (CC BY 4.0) - sqlstreak](https://sqlstreak.com/datasets)
 
 **Interactive**
+- [The Invoice That Doubled](https://stacktakt.com/examples/sql-challenge/) - Free browser SQLite exercise on fixing join fanout, with a synthetic database and tested solutions.
 - [SQLBattle](https://sqlbattle.dev/)
 - [Schemaverse](https://schemaverse.com/)
 - [SQL Murder Mystery](https://mystery.knightlab.com/) [[LinkedIn]](https://www.linkedin.com/feed/update/urn:li:activity:7034209513167536130)
