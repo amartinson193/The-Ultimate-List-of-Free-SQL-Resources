@@ -130,6 +130,7 @@ Each resource may be tagged with a LinkedIn link in addition to the original lin
 - [SQL Tutorial - tutorialspoint.com](https://www.tutorialspoint.com/sql/) [[LinkedIn]](https://www.linkedin.com/posts/learning-sql_tutorialspoint-sql-tutorial-activity-7009200487606411264-33z4?utm_source=share&utm_medium=member_desktop)
 - [SQL Tutorial - Bipp.io](https://bipp.io/sql-tutorial) [[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7014299041085751296)
 - [SQL Tutorial - geeksforgeeks](https://www.geeksforgeeks.org/sql-tutorial/?ref=gcse)
+- [SQL.sb - Practical SQL Guides](https://sql.sb/en/)
 
 **Interactive**
 - [Khan Academy - Intro to SQL: Querying and Managing Data](https://www.khanacademy.org/computing/computer-programming/sql)
