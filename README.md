@@ -140,6 +140,7 @@ Each resource may be tagged with a LinkedIn link in addition to the original lin
 - [SQL Zoo](https://sqlzoo.net/wiki/SQL_Tutorial) 
 - [SQL Bolt](https://sqlbolt.com/)
 - [SQL Interactive Tutorial - SQLteaching.com](https://www.sqlteaching.com/)
+- [Learn SQL Step by Step - Query Dojo](https://querydojo.com/learn) (free, no sign-up)
 - [GalaXQL SQL Galaxy Interactive Tutorial](https://solhsa.com/g3/)
 - [Select Star SQL](https://selectstarsql.com/) [[LinkedIn]](https://www.linkedin.com/feed/update/urn:li:activity:6942500246333607937)
 - [SQL Tutorial - data.world](https://docs.data.world/en/98503-data-world-sql-tutorial.html#UUID-5b9804ef-9cdf-3266-5743-2d4353ef92f7) 
